@@ -1,0 +1,8 @@
+Zomato 
+
+Object -> Strings
+int64 -> Integer
+float64 -> float
+
+info() -> function to show info about the columns and their datatype and null or not null values
+describe() -> function to show the mathematical features like max, min, count, mean, std, 50%, 75%, 25%
